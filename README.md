@@ -2,7 +2,7 @@
 
 An end-to-end analysis of retail order data (2014–2017) using Python: data quality assessment, cleaning, business analysis, independent validation and visualization.
 
-📄 [Full project documentation](Retail Sales Analysis Project Documentation.pdf)
+📄 [Full project documentation](Retail_Sales_Analysis_Project_Documentation.pdf)
 
 ## Objectives
 
