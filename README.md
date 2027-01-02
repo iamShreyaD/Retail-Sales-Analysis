@@ -104,7 +104,7 @@ Retail-Sales-Analysis/
 
 ## Tools
 
-Python, pandas, NumPy, Matplotlib, Jupyter, Claude
+Python, pandas, NumPy, Jupyter, Claude
 
 ## Author
 
